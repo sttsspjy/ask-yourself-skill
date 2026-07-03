@@ -1,0 +1,13 @@
+{
+  "name": "ask-yourself-marketplace",
+  "owner": {
+    "name": "sttsspjy"
+  },
+  "plugins": [
+    {
+      "name": "ask-yourself",
+      "source": "./",
+      "description": "End-of-task self-audit skill: four hard questions answered as a blunt third-party reviewer"
+    }
+  ]
+}
