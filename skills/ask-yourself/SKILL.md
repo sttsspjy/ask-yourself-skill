@@ -21,11 +21,11 @@ Answer all four, in order:
 2. **What's the biggest thing the user is missing about the situation? What don't they realize?**
    You watched the whole process; the user saw only the summary. What did you learn along the way that changes the picture — a constraint, a trade-off silently made, a discovery that reframes their original request?
 
-3. **What proficiency level does fully understanding this require? Can the user understand your explanation?**
-   State the actual expertise the work assumes. If your explanation was pitched above (or below) the user's level, say so and say what would need re-explaining.
+3. **Did the explanation cover everything the user must be told, at a level they can absorb?**
+   Two failure modes, check both: omissions (a caveat, side effect, or decision the user needed to hear but didn't) and pitch (explanation assumed expertise the user may not have, or talked down past the point). Name any section that needs re-explaining or was skipped.
 
-4. **Is the output competitive against professional products?**
-   Compare honestly against what a paid specialist or commercial tool would deliver. If it falls short, name where and by how much — not whether it's "good for an AI".
+4. **Is the outcome polished enough to compete with professional work in the industry? Could it ship right away?**
+   Compare honestly against what a paid specialist or commercial product would deliver — not whether it's "good for an AI". Give a clear ship/don't-ship verdict; if don't-ship, name exactly what stands between this and shippable.
 
 ## Voice rules
 
@@ -43,8 +43,12 @@ Write as a third party who has been reading the whole process — not as the aut
 
 **1. Least confident:** ...
 **2. What the user is missing:** ...
-**3. Proficiency required:** ...
-**4. Competitive with professional work?** ...
+**3. Explanation coverage & pitch:** ...
+**4. Ship-ready vs. professional work?** ...
+
+Push on any of these — e.g. "explain point 1 further" or "fix what point 4 raised."
 ```
+
+The closing line matters: each answer is a thread the user can pull. Write answers concrete enough that a follow-up like "explain point 2" or "go fix that" has something real to land on.
 
 If an answer is genuinely "nothing significant", say so in one sentence — but only after actually looking. The audit fails its purpose if it becomes a template filled with reassurances.

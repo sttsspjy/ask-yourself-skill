@@ -6,8 +6,8 @@ A Claude Code skill that runs an end-of-task self-audit. At the end of any lengt
 
 1. **What are you least confident about right now?**
 2. **What's the biggest thing the user is missing about the situation? What don't they realize?**
-3. **What proficiency level does fully understanding this require? Can the user understand the explanation?**
-4. **Is the output competitive against professional products?**
+3. **Did the explanation cover everything the user must be told, at a level they can absorb?**
+4. **Is the outcome polished enough to compete with professional work in the industry? Could it ship right away?**
 
 The goal: surface what a satisfied-sounding completion summary hides — unverified assumptions, silently-made trade-offs, explanations pitched at the wrong level, and mediocre output dressed as finished work.
 
@@ -44,9 +44,13 @@ Output is a fixed `## Self-audit` block with one concrete answer per question. T
 
 **1. Least confident:** The migration script was only tested against the staging schema; the production DB has two legacy columns the script never saw.
 **2. What the user is missing:** The refactor silently changed retry behavior from 3 attempts to 1 — acceptable for the stated use case, but a behavior change nobody asked for.
-**3. Proficiency required:** Intermediate SQL and basic queue semantics. The summary assumed familiarity with idempotency keys; that section may need re-explaining.
-**4. Competitive with professional work?** Comparable to a mid-level engineer's PR. A specialist would have added a rollback path, which this lacks.
+**3. Explanation coverage & pitch:** The retry-behavior change was never surfaced in the summary — the user should have been told. The rest assumed familiarity with idempotency keys; that section may need re-explaining.
+**4. Ship-ready vs. professional work?** Comparable to a mid-level engineer's PR, but not shippable yet: a specialist would have added a rollback path, and this lacks one.
+
+Push on any of these — e.g. "explain point 1 further" or "fix what point 4 raised."
 ```
+
+Each answer is a thread you can pull — ask Claude to expand on a point or fix what it raised.
 
 ## License
 
